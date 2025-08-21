@@ -1,0 +1,1 @@
+writes multiple lines using multiple methods; includes /wx/poke to force-write.
